@@ -1,0 +1,13 @@
+# never publish secrets or your documents
+.env
+**/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/model_cache/
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.zip
+*.pdf
+*.docx

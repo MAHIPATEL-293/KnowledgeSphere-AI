@@ -1,0 +1,7 @@
+name = "knowledgesphere-37474"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-03-01"
+
+[[kv_namespaces]]
+binding = "SHARED_LIBRARY"
+id = "b9cc6d3cf7794efcae196868c2ff4e17"

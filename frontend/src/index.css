@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* White theme. Every page uses these two scales, so recolouring here changes the whole app. */
+@theme {
+  --color-slate-50: #f8f9fb;
+  --color-slate-100: #f2f4f7;
+  --color-slate-200: #e8eaef;
+  --color-slate-300: #dadde5;
+  --color-slate-400: #9aa1ae;
+  --color-slate-500: #6b7280;
+  --color-slate-800: #252a34;
+  --color-slate-900: #14171f;
+  --color-indigo-50: #f3f6ff;
+  --color-indigo-100: #e8eefe;
+  --color-indigo-200: #d3defd;
+  --color-indigo-300: #adc1fa;
+  --color-indigo-500: #5b7cf0;
+  --color-indigo-600: #3f5fe0;
+  --color-indigo-700: #324cc0;
+}
+
+:root { color-scheme: light; }
+body { @apply bg-slate-50 text-slate-800 antialiased; font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
+.input { @apply rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm outline-none transition placeholder:text-slate-400 hover:border-slate-300 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100; }
+input[type="checkbox"], input[type="range"] { accent-color: var(--color-indigo-600); }
+mark { @apply rounded bg-amber-100 px-0.5 text-slate-900; }
+.btn-link { @apply rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium transition hover:bg-slate-50; }
+.thin-scroll { scrollbar-width: thin; scrollbar-color: var(--color-slate-300) transparent; }
